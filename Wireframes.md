@@ -1,18 +1,17 @@
 **Homepage**
-
-![splashpage](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/70061ae2-00aa-4237-9070-c97f07d63d42)
+![splashpageWireframe](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/2ea81a5b-dcda-4b03-aa4d-a38d347236aa)
 
 **Sign in page**
 
-![sign in page](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/d838e6f8-db47-43e4-a592-9eabb4594f72)
+![sign in page wireframe](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/58edc4c1-1d14-485c-b074-6a5574e5fc6c)
 
 **Game page**
+![individualgamespageWireframe](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/a0b0b9a6-c332-4b9e-9732-33d7cdbc5a8c)
 
-![individualgamespage](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/d820b194-df51-4f1b-bbf4-2630fe2e9b05)
 
 **Cart page**
-
-![cartPage](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/08dc9cb6-86e5-446e-8855-2ba7105b43eb)
+![cartPage wireframe](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/058988ec-bd90-47ad-82f3-1e66a5d33541)
 
 **Checkout page**
-![Checkout page](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/fcb7c4e5-31c3-4fdf-b111-46b852a2caca)
+
+![Checkout pageWireframe](https://github.com/elcruzada/UntetheredEdge-Games-Store/assets/111308700/bac7b7b1-4a18-4395-95f0-821815280694)
