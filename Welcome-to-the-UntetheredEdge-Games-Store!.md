@@ -1,8 +1,8 @@
 Welcome to the UntetheredEdge-Games-Store wiki!
 
-User Stories
+# User Stories
 
-Users
+## Users
 
 **Sign Up**
 
