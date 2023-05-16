@@ -42,7 +42,7 @@ So that I can easily log out to keep my information secure.
 
 ## Games
 
-**Create FauxTweets**
+**Create Games**
 
 * As a logged in user, I want to be able to post new games.
 * When I'm on the /games/new page:
@@ -73,3 +73,35 @@ So that I can fix any errors I make in my games.
 * When I'm on my account page:
 I can click "Delete" to permanently delete a game I have posted.
 So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Cart and Orders
+
+**Create Cart and Orders**
+
+* As a logged in user, I want to be able to create a new order transaction from games I've purchased on my homepage and cart.
+* When I'm on the /cart page:
+I can put items in my cart. So that I can create new orders from my cart.
+
+**Viewing Cart and Orders**
+As a logged in or logged out user, I want to be able to view my orders in my account page as well as view the items in my cart.
+When I log in I should be able to see the cart in the homepage.
+
+* When I'm on the cart page:
+I can view all of the games that I've added to my cart.
+As a logged in user, I want to be able to view my cart and have a checkout option there.
+
+* When I'm on my user profile:
+I can view all of the orders that I've purchased, as well as the associated game information.
+So that I have a good log of what I've bought before.
+
+**Updating Cart and Orders**
+
+* As a logged in user, I want to be able to edit my cart page by adding and removing items from the cart.
+* When I'm on my cart page I can update the list of items in the cart page by adding and removing items in the cart.
+
+**Deleting Cart and Orders**
+
+* As a logged in user, I want to be able to remove items from my cart by clicking a remove button associated with the game in my cart page.
+* When I'm on my account page:
+I can click "Remove" to remove items in my cart.
+So that when I realize I don't want to buy something I have removed it.
