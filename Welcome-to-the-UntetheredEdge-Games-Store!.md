@@ -50,7 +50,7 @@ I can write and submit a new game.
 So that users can view the game and buy the game.
 
 **Viewing Games**
- As a logged in or logged out user, I want to be able to view games on the homepage.
+* As a logged in or logged out user, I want to be able to view games on the homepage.
 
 * When I'm on the homepage discover tab:
 I can view 5 promoted games as well as games that are on sale, recently released, etc.
@@ -84,7 +84,7 @@ I can write and submit a new comment.
 So that users can write a new comment.
 
 **Viewing Comments**
-As a logged in or logged out user, I want to be able to view comments on a single details games page.
+*As a logged in or logged out user, I want to be able to view comments on a single details games page.
 As a logged in user, I want to be able to view a specific game and the associated comments that can be updated and deleted.
 
 **Updating Comments**
