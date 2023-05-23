@@ -10,22 +10,20 @@
 * Logged in users can edit and delete their own games pages.
 * All users can view games
 
+## Comments
+* Logged in users can comment on a game
+* Logged in users can remove their comments.
+
 ## Cart and Orders
 
 * Logged in users can add items to a cart
 * Logged in users can remove items in a cart
 * Logged in users can purchase items either in the games page or cart
 
-# Future features
-
 ## News
 
 * Certain Logged in users can publish gaming news
 * All users can view the news
-
-## Comments
-* Logged in users can comment on a game
-* Logged in users can remove their comments.
 
 ## Wishlist
 
