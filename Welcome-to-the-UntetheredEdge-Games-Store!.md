@@ -74,6 +74,27 @@ So that I can fix any errors I make in my games.
 I can click "Delete" to permanently delete a game I have posted.
 So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+## Comments
+
+**Create Comments**
+
+* As a logged in user, I want to be able to post new comments.
+* When I'm on the /games/new page:
+I can write and submit a new comment.
+So that users can write a new comment.
+
+* Viewing Games
+* As a logged in or logged out user, I want to be able to view comments on a single details games page.
+As a logged in user, I want to be able to view a specific game and the associated comments that can be updated and deleted.
+
+**Updating Comments**
+
+* As a logged in user, I want to be able to edit my Games by clicking an update button in my comments on an account page.
+
+**Deleting Comments**
+
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with my comments on a single game details page.
+
 ## Cart and Orders
 
 **Create Cart and Orders**
